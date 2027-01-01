@@ -1,3 +1,5 @@
+![AIYEYO 个人 IP 策划 Skill｜从专业经验到个人品牌](assets/personal-ip-skill.png)
+
 # AIYEYO 个人 IP 策划 Skill
 
 [English guide](README.en.md) · [Download the English Skill](https://raw.githubusercontent.com/geek-lion/aiyeyo-personal-ip-skill/main/personal-ip-interview-en/SKILL.md) · [下载完整 Skill](https://raw.githubusercontent.com/geek-lion/aiyeyo-personal-ip-skill/main/personal-ip-interview/SKILL.md) · [简短演示](examples/first-topic.md)

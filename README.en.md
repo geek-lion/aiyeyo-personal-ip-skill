@@ -1,3 +1,5 @@
+![AIYEYO Personal IP Skill — guided interviews for personal branding](assets/personal-ip-skill.png)
+
 # AIYEYO Personal Branding Skill
 
 [中文](README.md) · [Download the English Skill](https://raw.githubusercontent.com/geek-lion/aiyeyo-personal-ip-skill/main/personal-ip-interview-en/SKILL.md) · [Read or copy the English instructions](personal-ip-interview-en/SKILL.md) · [Chinese Skill](personal-ip-interview/SKILL.md)
